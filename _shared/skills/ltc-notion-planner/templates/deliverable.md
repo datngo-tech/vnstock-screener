@@ -1,0 +1,1 @@
+../../ltc-wms-adapters/notion/templates/deliverable.md

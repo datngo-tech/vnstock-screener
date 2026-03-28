@@ -1,0 +1,1 @@
+../../ltc-wms-adapters/notion/templates/task.md

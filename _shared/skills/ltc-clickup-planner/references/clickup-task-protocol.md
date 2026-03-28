@@ -1,0 +1,1 @@
+../../ltc-wms-adapters/clickup/task-protocol.md

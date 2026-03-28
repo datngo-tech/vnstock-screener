@@ -1,0 +1,1 @@
+../../ltc-wms-adapters/notion/task-protocol.md

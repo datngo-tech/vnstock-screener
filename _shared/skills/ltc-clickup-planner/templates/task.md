@@ -1,0 +1,1 @@
+../../ltc-wms-adapters/clickup/templates/task.md
